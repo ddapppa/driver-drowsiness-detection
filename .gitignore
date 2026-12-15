@@ -1,0 +1,56 @@
+# ---------------------------------------------------------------
+# Python / Jupyter / editors
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ---------------------------------------------------------------
+# PRIVACY — datasets are never committed
+#   * self-recorded videos/frames contain participants' faces
+#   * NTHU-DDD and MRL Eye must be obtained from their owners
+# ---------------------------------------------------------------
+data/
+**/raw_video/
+**/self_recorded/
+**/sessions/
+streamlit_app/dataset cadangan/
+streamlit_app/temp_dataset/
+streamlit_app/logs/
+*.avi
+*.mov
+*.mkv
+*.jpg
+*.jpeg
+!assets/*.jpg
+
+# ---------------------------------------------------------------
+# Model weights & intermediate tensors (download from GitHub Releases)
+# ---------------------------------------------------------------
+models/
+*.pth
+*.pt
+*.onnx
+*.npz
+*.npy
+*.h5
+*.pkl
+*.zip
+*.rar
+
+# Raw screen recordings (only the processed assets/demo.* is committed)
+*.mp4
+!assets/*.mp4
+
+# ---------------------------------------------------------------
+# Private documents (thesis drafts, reports, journals)
+# ---------------------------------------------------------------
+*.docx
+*.pptx
+references/

@@ -1,0 +1,15 @@
+# Environment untuk MacBook Apple Silicon (M1/M2/M3) — khusus menjalankan aplikasi (bukan notebook training)
+# Cara yang disarankan (progres unduhan terlihat), dari folder streamlit_app:
+#     conda create -n skripsi_mac python=3.10 -y
+#     conda activate skripsi_mac
+#     pip install -r macbook/requirements_mac.txt
+# Alternatif satu perintah (tanpa progres): conda env create -f macbook/environment_mac.yml
+# Versi paket sama dengan PC (environment.yml), kecuali PyTorch: versi Mac (mendukung GPU Apple/MPS), bukan versi CUDA.
+name: skripsi_mac
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+      - -r requirements_mac.txt

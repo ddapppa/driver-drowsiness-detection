@@ -1,0 +1,7 @@
+Seed,Pembanding,"Swin benar, lain salah","Swin salah, lain benar",p-value,Kesimpulan
+42,SWIN vs MOBILENET,94,39,0.0,Berbeda bermakna
+42,SWIN vs VGG19,172,58,0.0,Berbeda bermakna
+0,SWIN vs MOBILENET,106,96,0.5267,Setara
+0,SWIN vs VGG19,144,73,0.0,Berbeda bermakna
+1,SWIN vs MOBILENET,91,56,0.0049,Berbeda bermakna
+1,SWIN vs VGG19,100,75,0.0693,Setara

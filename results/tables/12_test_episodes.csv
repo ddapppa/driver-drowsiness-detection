@@ -1,0 +1,41 @@
+video,mulai_s,instruksi_awal,durasi_s,terdeteksi,alarm_sejak_awal,waktu_alarm_s,porsi_alarm,sistem
+106_glasses_sleepyCombination,5.0,"Mata sayu, kedip pelan",39.963,True,False,4.458,0.7166666666666667,S0
+106_glasses_slowBlinkWithNodding,6.0,Kedip sangat lambat sambil kepala mengangguk pelan,13.981100000000001,True,False,0.9597999999999995,0.7666666666666667,S0
+106_glasses_slowBlinkWithNodding,26.0,Kedip sangat lambat sambil kepala mengangguk pelan,18.9755,True,False,1.5977999999999994,0.643859649122807,S0
+106_glasses_yawning,6.0,"Menguap dua kali, mata ikut menyipit",11.967099999999999,True,True,0.0,1.0,S0
+106_glasses_yawning,25.0,"Menguap berulang, mata sayu di antara kuapan",19.955299999999998,True,False,3.9837999999999987,0.6377295492487479,S0
+106_noglasses_sleepyCombination,5.0,"Mata sayu, kedip pelan",39.967,True,False,2.3064999999999998,0.9191666666666667,S0
+106_noglasses_slowBlinkWithNodding,6.0,Kedip sangat lambat sambil kepala mengangguk pelan,13.9659,True,True,0.0,0.9595238095238096,S0
+106_noglasses_slowBlinkWithNodding,26.0,Kedip sangat lambat sambil kepala mengangguk pelan,18.960400000000003,True,False,2.9901000000000018,0.7666666666666667,S0
+106_noglasses_yawning,6.0,"Menguap dua kali, mata ikut menyipit",11.9533,True,True,0.0,0.6239554317548747,S0
+106_noglasses_yawning,25.0,"Menguap berulang, mata sayu di antara kuapan",19.977300000000003,True,False,1.8293,0.8768718801996672,S0
+106_glasses_sleepyCombination,5.0,"Mata sayu, kedip pelan",39.963,True,False,3.929499999999999,0.7058333333333333,S1
+106_glasses_slowBlinkWithNodding,6.0,Kedip sangat lambat sambil kepala mengangguk pelan,13.981100000000001,True,False,1.1397999999999993,0.5071428571428571,S1
+106_glasses_slowBlinkWithNodding,26.0,Kedip sangat lambat sambil kepala mengangguk pelan,18.9755,True,False,2.062100000000001,0.6333333333333333,S1
+106_glasses_yawning,6.0,"Menguap dua kali, mata ikut menyipit",11.967099999999999,True,True,0.0,0.8305555555555556,S1
+106_glasses_yawning,25.0,"Menguap berulang, mata sayu di antara kuapan",19.955299999999998,True,False,4.196100000000001,0.5926544240400667,S1
+106_noglasses_sleepyCombination,5.0,"Mata sayu, kedip pelan",39.967,True,False,2.4025999999999996,0.94,S1
+106_noglasses_slowBlinkWithNodding,6.0,Kedip sangat lambat sambil kepala mengangguk pelan,13.9659,True,True,0.0,0.8547619047619047,S1
+106_noglasses_slowBlinkWithNodding,26.0,Kedip sangat lambat sambil kepala mengangguk pelan,18.960400000000003,True,False,2.031100000000002,0.6614035087719298,S1
+106_noglasses_yawning,6.0,"Menguap dua kali, mata ikut menyipit",11.9533,True,False,0.33919999999999995,0.40668523676880225,S1
+106_noglasses_yawning,25.0,"Menguap berulang, mata sayu di antara kuapan",19.977300000000003,True,False,1.8017000000000003,0.8535773710482529,S1
+106_glasses_sleepyCombination,5.0,"Mata sayu, kedip pelan",39.963,True,False,2.7936999999999994,0.8725,S2
+106_glasses_slowBlinkWithNodding,6.0,Kedip sangat lambat sambil kepala mengangguk pelan,13.981100000000001,True,False,1.0682,0.3476190476190476,S2
+106_glasses_slowBlinkWithNodding,26.0,Kedip sangat lambat sambil kepala mengangguk pelan,18.9755,True,False,2.159700000000001,0.40350877192982454,S2
+106_glasses_yawning,6.0,"Menguap dua kali, mata ikut menyipit",11.967099999999999,True,False,1.5893999999999995,0.5277777777777778,S2
+106_glasses_yawning,25.0,"Menguap berulang, mata sayu di antara kuapan",19.955299999999998,True,False,4.2437000000000005,0.4741235392320534,S2
+106_noglasses_sleepyCombination,5.0,"Mata sayu, kedip pelan",39.967,True,False,1.7440999999999995,0.9566666666666667,S2
+106_noglasses_slowBlinkWithNodding,6.0,Kedip sangat lambat sambil kepala mengangguk pelan,13.9659,True,True,0.0,0.919047619047619,S2
+106_noglasses_slowBlinkWithNodding,26.0,Kedip sangat lambat sambil kepala mengangguk pelan,18.960400000000003,True,False,1.8225000000000016,0.7614035087719299,S2
+106_noglasses_yawning,6.0,"Menguap dua kali, mata ikut menyipit",11.9533,True,False,0.37159999999999993,0.479108635097493,S2
+106_noglasses_yawning,25.0,"Menguap berulang, mata sayu di antara kuapan",19.977300000000003,True,False,1.4266000000000005,0.9034941763727121,S2
+106_glasses_sleepyCombination,5.0,"Mata sayu, kedip pelan",39.963,True,False,5.5455000000000005,0.5166666666666667,S3
+106_glasses_slowBlinkWithNodding,6.0,Kedip sangat lambat sambil kepala mengangguk pelan,13.981100000000001,True,False,2.1315999999999997,0.17142857142857143,S3
+106_glasses_slowBlinkWithNodding,26.0,Kedip sangat lambat sambil kepala mengangguk pelan,18.9755,True,False,8.717699999999997,0.14385964912280702,S3
+106_glasses_yawning,6.0,"Menguap dua kali, mata ikut menyipit",11.967099999999999,True,False,2.5429000000000004,0.3055555555555556,S3
+106_glasses_yawning,25.0,"Menguap berulang, mata sayu di antara kuapan",19.955299999999998,True,False,5.2795999999999985,0.21702838063439064,S3
+106_noglasses_sleepyCombination,5.0,"Mata sayu, kedip pelan",39.967,True,False,4.2715,0.8233333333333334,S3
+106_noglasses_slowBlinkWithNodding,6.0,Kedip sangat lambat sambil kepala mengangguk pelan,13.9659,True,False,2.5921000000000003,0.5166666666666667,S3
+106_noglasses_slowBlinkWithNodding,26.0,Kedip sangat lambat sambil kepala mengangguk pelan,18.960400000000003,True,False,4.094200000000001,0.4,S3
+106_noglasses_yawning,6.0,"Menguap dua kali, mata ikut menyipit",11.9533,True,False,9.5514,0.11420612813370473,S3
+106_noglasses_yawning,25.0,"Menguap berulang, mata sayu di antara kuapan",19.977300000000003,True,False,2.9926999999999992,0.7420965058236273,S3

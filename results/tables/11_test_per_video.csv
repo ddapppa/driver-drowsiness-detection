@@ -1,0 +1,34 @@
+metode,video,recall_kantuk,alarm_palsu
+LSTM (rata-rata 1 detik),006_glasses_nonsleepyCombination,,0.1886645962732919
+LSTM (rata-rata 1 detik),006_glasses_sleepyCombination,0.5093385214007782,0.4920634920634921
+LSTM (rata-rata 1 detik),006_glasses_slowBlinkWithNodding,0.689119170984456,0.8470906630581867
+LSTM (rata-rata 1 detik),106_glasses_nonsleepyCombination,,0.19168026101141922
+LSTM (rata-rata 1 detik),106_glasses_sleepyCombination,0.7765466297322253,0.0
+LSTM (rata-rata 1 detik),106_glasses_slowBlinkWithNodding,0.6588888888888889,0.13716814159292035
+LSTM (rata-rata 1 detik),106_glasses_yawning,0.7416762342135477,0.94140625
+LSTM (rata-rata 1 detik),106_noglasses_nonsleepyCombination,,0.046862589356632234
+LSTM (rata-rata 1 detik),106_noglasses_sleepyCombination,0.9922145328719724,0.0
+LSTM (rata-rata 1 detik),106_noglasses_slowBlinkWithNodding,0.893569844789357,0.4690265486725663
+LSTM (rata-rata 1 detik),106_noglasses_yawning,0.8029782359679267,0.13671875
+Sistem ambang lama,006_glasses_nonsleepyCombination,,0.014363354037267073
+Sistem ambang lama,006_glasses_sleepyCombination,0.23657587548638132,0.0
+Sistem ambang lama,006_glasses_slowBlinkWithNodding,0.29015544041450775,0.2882273342354533
+Sistem ambang lama,106_glasses_nonsleepyCombination,,0.1517128874388255
+Sistem ambang lama,106_glasses_sleepyCombination,0.7072945521698984,0.0
+Sistem ambang lama,106_glasses_slowBlinkWithNodding,0.4777777777777778,0.11061946902654862
+Sistem ambang lama,106_glasses_yawning,0.5866819747416763,0.58203125
+Sistem ambang lama,106_noglasses_nonsleepyCombination,,0.045274027005559936
+Sistem ambang lama,106_noglasses_sleepyCombination,0.9775086505190311,0.0
+Sistem ambang lama,106_noglasses_slowBlinkWithNodding,0.7638580931263859,0.2522123893805309
+Sistem ambang lama,106_noglasses_yawning,0.6632302405498282,0.0
+Fuzzy terkalibrasi,006_glasses_nonsleepyCombination,,0.07104037267080743
+Fuzzy terkalibrasi,006_glasses_sleepyCombination,0.4385214007782101,0.0
+Fuzzy terkalibrasi,006_glasses_slowBlinkWithNodding,0.38860103626943004,0.060893098782138
+Fuzzy terkalibrasi,106_glasses_nonsleepyCombination,,0.21696574225122345
+Fuzzy terkalibrasi,106_glasses_sleepyCombination,0.866112650046168,0.0
+Fuzzy terkalibrasi,106_glasses_slowBlinkWithNodding,0.35777777777777775,0.013274336283185861
+Fuzzy terkalibrasi,106_glasses_yawning,0.5109070034443168,0.45703125
+Fuzzy terkalibrasi,106_noglasses_nonsleepyCombination,,0.10007942811755366
+Fuzzy terkalibrasi,106_noglasses_sleepyCombination,0.9974048442906575,0.05084745762711862
+Fuzzy terkalibrasi,106_noglasses_slowBlinkWithNodding,0.8614190687361419,0.4557522123893806
+Fuzzy terkalibrasi,106_noglasses_yawning,0.7640320733104238,0.03515625

@@ -1,0 +1,32 @@
+{
+  "opened_at": "2026-10-08T11:08:24",
+  "params_sha256": {
+    "CNN_BASIC_seed42": "7c2afe5e5b4c0f6a9826155f3d9642503650cc1fdfab77cbbc1e2dd37c78e1c7",
+    "CNN_BASIC_seed0": "37e0317d6b411ebfce353a311bf0fdc185c3bab6146080ae3c8ab954218c1433",
+    "CNN_BASIC_seed1": "9846dc5e32402462ff7864b8bc4e6c06f446165bbd5ba8c4a8058921a9a2e13a",
+    "MOBILENET_seed42": "c369f6452cb06a00ed4adb30bd2869d03c90bde52aaa42a9e5bfa61eec4959ee",
+    "MOBILENET_seed0": "19a678460fcf688938103f197dbcf4b7883740a22789c49608c70fb6acab014c",
+    "MOBILENET_seed1": "7cd86ea448db58f127a377d06fa57e1e192cc290a3d914dae4a5e857860081df",
+    "VGG19_seed42": "dbc0fe9fd978096739f8bc5847bc3338f50a39260ae928e5b40f95ae1931fd61",
+    "VGG19_seed0": "37e0317d6b411ebfce353a311bf0fdc185c3bab6146080ae3c8ab954218c1433",
+    "VGG19_seed1": "c369f6452cb06a00ed4adb30bd2869d03c90bde52aaa42a9e5bfa61eec4959ee",
+    "SWIN_seed42": "37e0317d6b411ebfce353a311bf0fdc185c3bab6146080ae3c8ab954218c1433",
+    "SWIN_seed0": "37e0317d6b411ebfce353a311bf0fdc185c3bab6146080ae3c8ab954218c1433",
+    "SWIN_seed1": "a9df79172728a9cbe72110ba41ee938c6139de81e7c2e8b39da03ee9cde8e6b6"
+  },
+  "model_sha256": {
+    "CNN_BASIC_seed42": "f9a811186f939048ec11d27dfa89f8a4e89690c65f33d6044bc368ade4be1cb2",
+    "CNN_BASIC_seed0": "ad56ec9858ca51c7e1b7f5714b3e38492ae6c16f52ce52e81468476dc3ec1169",
+    "CNN_BASIC_seed1": "94b927c316921f5e4eb3bd0980c72a6960e39e0a1b91f6dff48340e990103c90",
+    "MOBILENET_seed42": "2b535a047aa4342a65fd6e7910fcb7e0aa4685ec56dd1b2d0eb13471cf638368",
+    "MOBILENET_seed0": "b9df8521946a04a36ec2b1b94d80cad6522451a77eb274163c65dbac262ec8c4",
+    "MOBILENET_seed1": "2430b34cb1425d4ef06ff743e982ca00b5b70eb19d046a9aff6017333f530b31",
+    "VGG19_seed42": "9fea79a885fd74267e6360e7e7fa3ff45e1f40ad8e3ef485d5ed03fee7e604ab",
+    "VGG19_seed0": "36a7405a7b6a835f25d359714dccf82b1a0e4b29461cf28d164aafeb9b99db39",
+    "VGG19_seed1": "2c66ac3499ba510cd2957be31582f873ccc541fb3ee26a1a05076f66be08c729",
+    "SWIN_seed42": "afd1fb276447f0746582426a1c4924ae6b3c0f4cdae6d5ca5fc35a846f1a01fd",
+    "SWIN_seed0": "cec4064963167c10b06d0c0ae49ecf3c8e208a9e1bf39364605491f8c9a06160",
+    "SWIN_seed1": "fa86fc4effad6d30bee60bbdfe857b5da1eb4f7869d43911ca2d487e13fede7b"
+  },
+  "kriteria": "K1 = F1 macro fuzzy terkalibrasi test total (rata-rata 3 seed); K2 = F1 fuzzy - F1 LSTM 1 detik; setara jika selisih < std terbesar"
+}

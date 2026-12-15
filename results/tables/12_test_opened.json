@@ -1,0 +1,18 @@
+{
+  "opened_at": "2026-10-10T12:38:31",
+  "sha256": {
+    "inference.py": "8d9574e04b99fb32cd8839c7274c37b6f2bb26933d6cdd607fe28d7418ccc856",
+    "fuzzy.py": "ec2efd015703781bc07980c7445dd1bdbb5da761be26e3d98db040ccd593d063",
+    "fuzzy_params.json": "37e0317d6b411ebfce353a311bf0fdc185c3bab6146080ae3c8ab954218c1433",
+    "fuzzy_params_app.json": "7be0214e05285d0ade75e89fad4c7ca0b521a72e4da5dcf4940284e6ddcb1a24",
+    "lstm": "afd1fb276447f0746582426a1c4924ae6b3c0f4cdae6d5ca5fc35a846f1a01fd",
+    "backbone": "9889ec401bfe84dc10141616a3720f8781536f9ab244c2107aadd1fea379ae37"
+  },
+  "settings": {
+    "sensitivity": "Sedang",
+    "alarm_hold_frames": 30,
+    "app_rules_changed": {
+      "RENDAH+TERTUTUP": "NORMAL"
+    }
+  }
+}

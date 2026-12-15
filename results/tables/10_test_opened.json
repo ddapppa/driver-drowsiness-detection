@@ -1,0 +1,47 @@
+{
+  "opened_at": "2026-10-07T22:00:37",
+  "app_model": {
+    "backbone": "SWIN",
+    "experiment": "B",
+    "seed": 42
+  },
+  "rule_model": {
+    "A": {
+      "backbone": "VGG19",
+      "experiment": "A",
+      "seed": 42
+    },
+    "B": {
+      "backbone": "MOBILENET",
+      "experiment": "B",
+      "seed": 42
+    }
+  },
+  "threshold": 0.5,
+  "model_sha256": {
+    "A/CNN_BASIC/seed_42": "9494634b22725092e2934daf86163547496e6b795b5aa5f93d574e9f160129ad",
+    "A/CNN_BASIC/seed_0": "9b1db180e1b3d3362929f987b4b34fc572593765fabdbce0f31f45ecd1832679",
+    "A/CNN_BASIC/seed_1": "2d62ce394e086de93f6c01efd4d872f4620bf47accd4ea22e0f9908e9a159a36",
+    "A/MOBILENET/seed_42": "4e20ece263b528af9758d46603b83a50cbdf54f0bd823884f1c8163dca96bdcf",
+    "A/MOBILENET/seed_0": "df7308726eb848138265b3b257d5020c5bfb7ecd8459e0c173a0a249eb558260",
+    "A/MOBILENET/seed_1": "de206e0446190c9285b48b2e823b73aeae99cb2f6556773d6599f29dc8e67189",
+    "A/VGG19/seed_42": "9c977231ddd75f2c444a01dd6f8798792d94a58a39466f875afc3e7e2ed329cf",
+    "A/VGG19/seed_0": "d38ea9db42bca9710dd9b82fc9456b4e0033cec34ba2b411eeb53b404197a0e5",
+    "A/VGG19/seed_1": "77d7fac29cfcfabb039ab84c6f6294efbde17369dc5f4ce732ce0f09c2203856",
+    "A/SWIN/seed_42": "0fabbcf2a4368153d0e877bd46e84795e47e62c9108bb524f9f52a8f060e156a",
+    "A/SWIN/seed_0": "da30c00b1d3e41b2d3b4b17d9e452223a360ac0a19fc389b8e2d5e31f9cd210f",
+    "A/SWIN/seed_1": "112461b31adafa580f4d5dc4de83ed92d11195ba0a64aa54a803ea12ad6d9714",
+    "B/CNN_BASIC/seed_42": "f9a811186f939048ec11d27dfa89f8a4e89690c65f33d6044bc368ade4be1cb2",
+    "B/CNN_BASIC/seed_0": "ad56ec9858ca51c7e1b7f5714b3e38492ae6c16f52ce52e81468476dc3ec1169",
+    "B/CNN_BASIC/seed_1": "94b927c316921f5e4eb3bd0980c72a6960e39e0a1b91f6dff48340e990103c90",
+    "B/MOBILENET/seed_42": "2b535a047aa4342a65fd6e7910fcb7e0aa4685ec56dd1b2d0eb13471cf638368",
+    "B/MOBILENET/seed_0": "b9df8521946a04a36ec2b1b94d80cad6522451a77eb274163c65dbac262ec8c4",
+    "B/MOBILENET/seed_1": "2430b34cb1425d4ef06ff743e982ca00b5b70eb19d046a9aff6017333f530b31",
+    "B/VGG19/seed_42": "9fea79a885fd74267e6360e7e7fa3ff45e1f40ad8e3ef485d5ed03fee7e604ab",
+    "B/VGG19/seed_0": "36a7405a7b6a835f25d359714dccf82b1a0e4b29461cf28d164aafeb9b99db39",
+    "B/VGG19/seed_1": "2c66ac3499ba510cd2957be31582f873ccc541fb3ee26a1a05076f66be08c729",
+    "B/SWIN/seed_42": "afd1fb276447f0746582426a1c4924ae6b3c0f4cdae6d5ca5fc35a846f1a01fd",
+    "B/SWIN/seed_0": "cec4064963167c10b06d0c0ae49ecf3c8e208a9e1bf39364605491f8c9a06160",
+    "B/SWIN/seed_1": "fa86fc4effad6d30bee60bbdfe857b5da1eb4f7869d43911ca2d487e13fede7b"
+  }
+}

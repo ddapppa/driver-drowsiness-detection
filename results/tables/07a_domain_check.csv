@@ -1,0 +1,5 @@
+backbone,nthu_notdrowsy,nthu_drowsy,nthu_selisih,self_notdrowsy,self_drowsy,self_selisih
+cnn_basic,0.155,0.215,0.06,0.09,0.156,0.066
+mobilenet,0.157,0.35,0.193,0.18,0.39,0.21
+vgg19,0.163,0.364,0.202,0.157,0.363,0.206
+swin,0.173,0.356,0.182,0.222,0.442,0.219

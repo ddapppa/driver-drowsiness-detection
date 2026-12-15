@@ -1,0 +1,7 @@
+split,source,subjects,n_video,drowsy,notdrowsy,total,pct_drowsy
+train,nthu,"001, 005",16,22671,18278,40949,55.36
+train,self,"101, 102, 103, 105",31,23639,17415,41054,57.58
+val,nthu,002,8,10596,8237,18833,56.26
+val,self,104,8,6152,4439,10591,58.09
+test,nthu,006,3,2763,3976,6739,41.0
+test,self,106,8,6148,4439,10587,58.07

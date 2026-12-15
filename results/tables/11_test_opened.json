@@ -1,0 +1,23 @@
+{
+  "opened_at": "2026-10-07T22:45:14",
+  "fuzzy_params_sha256": "37e0317d6b411ebfce353a311bf0fdc185c3bab6146080ae3c8ab954218c1433",
+  "model_sha256": "afd1fb276447f0746582426a1c4924ae6b3c0f4cdae6d5ca5fc35a846f1a01fd",
+  "settings": {
+    "window": 30,
+    "smooth": 30,
+    "baseline_frames": 90,
+    "ear_column": "ear_mean",
+    "lstm_threshold": 0.5,
+    "legacy": {
+      "history": 30,
+      "warning": 23,
+      "danger": 30,
+      "min_history": 5,
+      "min_conf": 0.6,
+      "rapid_n": 3,
+      "rapid_prob": 0.35,
+      "ear_closed": 0.15,
+      "ear_drowsy": 0.2
+    }
+  }
+}

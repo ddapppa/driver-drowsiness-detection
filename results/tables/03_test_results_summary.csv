@@ -1,0 +1,7 @@
+,Accuracy (%),Accuracy (%),Precision,Precision,Recall,Recall,F1-Score,F1-Score,Recall Close-Eyes,Recall Close-Eyes
+,mean,std,mean,std,mean,std,mean,std,mean,std
+Model,,,,,,,,,,
+SWIN,97.59,0.1,97.44,0.15,97.48,0.08,97.46,0.1,96.98,0.33
+MOBILENET,97.2,0.21,97.03,0.34,97.08,0.13,97.05,0.22,96.56,0.63
+VGG19,96.78,0.42,96.42,0.59,96.85,0.25,96.62,0.43,97.14,0.54
+CNN_BASIC,91.91,1.5,91.51,1.85,91.55,1.16,91.48,1.49,90.0,2.36

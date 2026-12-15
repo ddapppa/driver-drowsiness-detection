@@ -1,0 +1,3 @@
+[server]
+maxUploadSize = 200  # batas upload 200MB
+enableStaticServing = true  # untuk static/alarm_beep.mp3

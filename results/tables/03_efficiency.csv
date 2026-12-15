@@ -1,0 +1,5 @@
+Model,Params (M),Inf. Time (ms/frame),Max FPS
+CNN_BASIC,0.16,0.81,1241
+MOBILENET,1.22,7.86,127
+VGG19,32.88,6.55,152
+SWIN,27.91,17.88,55

@@ -1,0 +1,7 @@
+Seed,Pembanding,"Swin benar, lain salah","Swin salah, lain benar",p-value,Kesimpulan,p asli,p (4 desimal),Ditulis di laporan
+42,SWIN vs MOBILENET,94,39,0.0,Berbeda bermakna,2.06e-06,0.0000,"p < 0,001"
+42,SWIN vs VGG19,172,58,0.0,Berbeda bermakna,2.68e-14,0.0000,"p < 0,001"
+0,SWIN vs MOBILENET,106,96,0.5267,Setara,0.527,0.5267,"p = 0,527"
+0,SWIN vs VGG19,144,73,0.0,Berbeda bermakna,1.64e-06,0.0000,"p < 0,001"
+1,SWIN vs MOBILENET,91,56,0.0049,Berbeda bermakna,0.00487,0.0049,"p = 0,005"
+1,SWIN vs VGG19,100,75,0.0693,Setara,0.0693,0.0693,"p = 0,069"

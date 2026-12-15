@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "drowsiness"
+version = "0.1.0"
+description = "Deteksi kantuk pengemudi berbasis Hybrid Swin Transformer–LSTM dengan sistem pakar fuzzy"
+requires-python = ">=3.10"
+authors = [{ name = "Daffa Nayottama" }]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,24 @@
+# Same versions as environment.yml (Python 3.10, NVIDIA GPU with CUDA 11.8).
+# CPU-only / Apple Silicon: install torch & torchvision from https://pytorch.org first,
+# or use streamlit_app/macbook/requirements_mac.txt.
+--extra-index-url https://download.pytorch.org/whl/cu118
+torch==2.7.1+cu118
+torchvision==0.22.1+cu118
+timm==1.0.25
+opencv-contrib-python==4.13.0.92
+mediapipe==0.10.14
+numpy==2.2.6
+pandas==2.3.3
+scikit-learn==1.7.2
+matplotlib==3.10.8
+seaborn==0.13.2
+albumentations==2.0.8
+pillow==11.1.0
+tqdm==4.67.3
+streamlit==1.56.0
+streamlit-webrtc==0.64.5
+streamlit-autorefresh==1.0.1
+scikit-fuzzy==0.5.0
+optuna==5.0.0
+pytest
+-e .
