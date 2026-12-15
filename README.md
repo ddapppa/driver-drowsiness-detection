@@ -19,10 +19,10 @@ to a working web application.
 
 ## Demo
 
-<!-- DEMO_GIF: replaced by assets/demo.gif once the screen recording is ready -->
-> 🎬 **Demo video coming soon.** It will show the live app: a 3-second calibration, normal driving (NORMAL),
-> talking and laughing without false alarms, slow blinking and yawning (WARNING), and eyes closed for several
-> seconds (DANGER + alarm).
+<div align="center">
+<img src="assets/demo.gif" alt="Live demo: calibration, talking and laughing without false alarms, eyes closed triggers DANGER" width="70%">
+<br><sub>Live webcam demo (sped up 1.5×): calibration → talking &amp; laughing stays NORMAL → eyes closed triggers DANGER.</sub>
+</div>
 
 <div align="center">
 <img src="assets/social_preview.png" alt="Project overview" width="85%">
@@ -275,8 +275,8 @@ A Streamlit web app (UI in Indonesian) with:
 **1. Environment** (Python 3.10, NVIDIA GPU recommended)
 
 ```bash
-git clone https://github.com/ddapppa/Sistem_Keamanan_Pada_Mobil.git
-cd Sistem_Keamanan_Pada_Mobil
+git clone https://github.com/ddapppa/driver-drowsiness-detection.git
+cd driver-drowsiness-detection
 conda env create -f environment.yml
 conda activate skripsi_env
 python -m drowsiness.config     # checks all paths
@@ -337,6 +337,6 @@ and library versions.
 Undergraduate thesis project, 2026.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/daffanayottama/)
-[![Email](https://img.shields.io/badge/Email-daffanayotama17%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:daffanayotama17@gmail.com)
+[![Email](https://img.shields.io/badge/Email-daffanayottama123%40gmail.com-D14836?logo=gmail&logoColor=white)](mailto:daffanayottama123@gmail.com)
 
 If you have questions about the project or opportunities to discuss, feel free to reach out.
