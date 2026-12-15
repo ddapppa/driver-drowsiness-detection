@@ -19,15 +19,14 @@ to a working web application.
 
 ## Demo
 
+<!-- DEMO_GIF: replaced by assets/demo.gif once the screen recording is ready -->
+> 🎬 **Demo video coming soon.** It will show the live app: a 3-second calibration, normal driving (NORMAL),
+> talking and laughing without false alarms, slow blinking and yawning (WARNING), and eyes closed for several
+> seconds (DANGER + alarm).
+
 <div align="center">
-
-![Demo of the application](assets/demo.gif)
-
+<img src="assets/social_preview.png" alt="Project overview" width="85%">
 </div>
-
-*The demo shows the live app: a short 3-second calibration, normal driving (NORMAL), slow blinking and
-yawning (WARNING), and eyes closed for several seconds (DANGER + alarm). Recorded locally on an RTX 3060 —
-see [How to run](#9-how-to-run) to try it yourself.*
 
 ---
 
@@ -283,16 +282,18 @@ conda activate skripsi_env
 python -m drowsiness.config     # checks all paths
 ```
 
-**2. Model weights** — download `models.zip` from the
-[Releases](https://github.com/ddapppa/Sistem_Keamanan_Pada_Mobil/releases) page and extract it in the
-project root, so that you have:
+**2. Model weights** — the trained weights are **not distributed** with this repository. To run the app,
+train the models with the notebooks (see *Reproducing the training* below) so that these files exist:
 
 ```
-models/mrl/SWIN/seed_0/SWIN_BEST.pth
-models/lstm/B/SWIN/seed_42/SWIN_LSTM.pth
-models/fuzzy/fuzzy_params.json
-models/fuzzy/fuzzy_params_app.json
+models/mrl/SWIN/seed_0/SWIN_BEST.pth        # notebook 03
+models/lstm/B/SWIN/seed_42/SWIN_LSTM.pth    # notebook 09_B
+models/fuzzy/fuzzy_params.json              # notebook 11
+models/fuzzy/fuzzy_params_app.json          # notebook 12
 ```
+
+Paths can also be overridden with the environment variables `LSTM_MODEL_PATH`, `FUZZY_PARAMS_PATH` and
+`FUZZY_APP_PARAMS_PATH`. For a live demo, feel free to [contact me](#11-author).
 
 **3. Run the app**
 
@@ -310,6 +311,9 @@ Good, even lighting and a camera slightly below eye level (like an in-car DMS ca
 ```bash
 pytest
 ```
+
+75 tests pass with the trained models and data present; without them, the tests that need model weights or
+dataset files are skipped automatically (58 pass, 17 skipped).
 
 **Reproducing the training:** download MRL Eye and NTHU-DDD into `data/raw/` (paths in
 `src/drowsiness/config.py`) and run the notebooks in order. Results are deterministic on the same hardware
